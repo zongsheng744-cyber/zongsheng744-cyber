@@ -20,3 +20,11 @@
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=zongsheng744-cyber&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zongsheng744-cyber&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zongsheng744-cyber/zongsheng744-cyber/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zongsheng744-cyber/zongsheng744-cyber/output/github-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/zongsheng744-cyber/zongsheng744-cyber/output/github-snake.svg" />
+  </picture>
+</div>
